@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/Secondary">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_mood_emoji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="32sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="😊" />
+
+        <TextView
+            android:id="@+id/tv_entry_date"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textColor="@color/Tertiary"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toStartOf="@+id/btn_delete_entry"
+            app:layout_constraintStart_toEndOf="@+id/tv_mood_emoji"
+            app:layout_constraintTop_toTopOf="@+id/tv_mood_emoji"
+            tools:text="2025-10-04" />
+
+        <TextView
+            android:id="@+id/tv_entry_note"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/Tertiary"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@+id/btn_delete_entry"
+            app:layout_constraintStart_toStartOf="@+id/tv_entry_date"
+            app:layout_constraintTop_toBottomOf="@+id/tv_entry_date"
+            tools:text="Had a great day finishing my project." />
+
+        <ImageButton
+            android:id="@+id/btn_delete_entry"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Delete Entry"
+            android:src="@drawable/ic_delete"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/Tertiary" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

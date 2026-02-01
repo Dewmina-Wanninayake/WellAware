@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.WellAware_The_App" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Primary brand color (Used for action bar, buttons, etc.) -->
+        <item name="colorPrimary">@color/Tertiary</item>
+        <!-- Dark background for the main UI surfaces -->
+        <item name="colorSurface">@color/Secondary</item>
+        <!-- Background for dialogs, windows, and main container -->
+        <item name="android:colorBackground">@color/Primary</item>
+
+        <!-- Text and icon color on top of the primary color -->
+        <item name="colorOnPrimary">@color/Tertiary</item>
+        <!-- Text and icon color on top of the background color -->
+        <item name="colorOnBackground">@color/Tertiary</item>
+
+        <!-- Status bar color (Matching the dark background) -->
+        <item name="android:statusBarColor">@color/Primary</item>
+
+        <!-- Setting windowLightStatusBar to false ensures status bar icons are light (white)
+             on the dark background. -->
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+
+        <!-- Main window background color (Ensures complete dark coverage) -->
+        <item name="android:windowBackground">@color/Primary</item>
+    </style>
+
+    <style name="Theme.WellAware_The_App" parent="Base.Theme.WellAware_The_App" />
+
+    <style name="Theme.App.PreloadSplash" parent="Theme.WellAware_The_App">
+        <item name="android:windowBackground">@color/Primary</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+    </style>
+
+    <style name="CalendarDayHeader">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/Tertiary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingVertical">8dp</item>
+    </style>
+
+    <style name="NeonDatePickerDialogTheme" parent="Theme.AppCompat.Light.Dialog">
+        <item name="android:windowBackground">@color/Secondary</item>
+        <item name="android:textColorPrimary">@color/Tertiary</item>
+        <item name="android:textColorSecondary">@color/Tertiary</item>
+        <item name="colorAccent">@color/Tertiary</item>
+        <item name="buttonBarPositiveButtonStyle">@style/DatePickerButtonStyle</item>
+        <item name="buttonBarNegativeButtonStyle">@style/DatePickerButtonStyle</item>
+    </style>
+
+    <style name="DatePickerButtonStyle" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:textColor">@color/Tertiary</item>
+    </style>
+
+
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/feature_container"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:background="@color/Secondary"
+        android:padding="16dp">
+
+        <ProgressBar
+            android:id="@+id/pb_feature_progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:indeterminate="false"
+            android:progressDrawable="@drawable/circular_progressbar"
+            android:max="100"
+            android:progress="50"
+
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@+id/tv_feature_name"
+            app:layout_constraintVertical_bias="0.3"/>
+
+        <ImageView
+            android:id="@+id/iv_feature_icon"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:contentDescription="@null"
+            android:padding="8dp"
+
+            app:layout_constraintEnd_toEndOf="@+id/pb_feature_progress"
+            app:layout_constraintStart_toStartOf="@+id/pb_feature_progress"
+            app:layout_constraintTop_toTopOf="@+id/pb_feature_progress"
+            app:layout_constraintBottom_toBottomOf="@+id/pb_feature_progress"
+
+            app:srcCompat="@drawable/ic_water_consumption" />
+
+        <TextView
+            android:id="@+id/tv_feature_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Feature Name"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/pb_feature_progress" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

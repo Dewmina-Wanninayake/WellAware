@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="Home" />
+        <item
+            android:id="@+id/nav_analysis"
+            android:icon="@drawable/ic_analytics"
+            android:title="Analysis" />
+        <item
+            android:id="@+id/nav_mood"
+            android:icon="@drawable/ic_mood"
+            android:title="Mood" />
+
+        <item
+            android:id="@+id/nav_water_consumption"
+            android:icon="@drawable/ic_water_consumption"
+            android:title="Water Consumption" />
+        <item
+            android:id="@+id/nav_activity_calendar"
+            android:icon="@drawable/ic_activity_calendar"
+            android:title="Activity Calendar" />
+        <item
+            android:id="@+id/nav_eye_care"
+            android:icon="@drawable/ic_eye_care"
+            android:title="Eye Care" />
+        <item
+            android:id="@+id/nav_sleep"
+            android:icon="@drawable/ic_sleep"
+            android:title="Sleep" />
+        <item
+            android:id="@+id/nav_fitness"
+            android:icon="@drawable/ic_fitness"
+            android:title="Fitness" />
+        <item
+            android:id="@+id/nav_prescriptions"
+            android:icon="@drawable/ic_prescriptions"
+            android:title="Prescriptions" />
+        <item
+            android:id="@+id/nav_medical_documents"
+            android:icon="@drawable/ic_medical_documents"
+            android:title="Medical Documents" />
+        <item
+            android:id="@+id/nav_step_counter"
+            android:icon="@drawable/ic_step_counter"
+            android:title="Step Counter" />
+    </group>
+
+    <item android:title="General">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="Settings" />
+        </menu>
+    </item>
+
+</menu>
